@@ -6,8 +6,6 @@ The document covers the process for contributing to the articles and code sample
 
 * [Process for contributing](#process-for-contributing)
 * [DOs and DON'Ts](#dos-and-donts)
-* [Building the docs](#building-the-docs)
-* [Contributor License Agreement](#contributor-license-agreement)
 
 This repository contains the conceptual documentation for APPSeCONNECT, an iPaaS Solution. 
 
