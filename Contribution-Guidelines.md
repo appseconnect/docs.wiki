@@ -20,7 +20,7 @@ The content inside the **docs** folder is organized into sections that are refle
 
 -or-
 
-You can also choose from existing issues for which community contributions are welcome. [Projects for .NET Community contributors](https://github.com/appseconnect/docs/projects) lists many of the work items that are available for commmunity contributors. Depending on your interests and level of commitment, you can choose from issues in the following categories:
+You can also choose from existing issues for which community contributions are welcome. [Projects for APPSeCONNECT Community contributors](https://github.com/appseconnect/docs/projects) lists many of the work items that are available for commmunity contributors. Depending on your interests and level of commitment, you can choose from issues in the following categories:
 
 - **Maintenance**. This category includes fairly simple contributions, such as fixing broken or incorrect links, adding missing code examples, or addressing limited content issues. In some cases, these issues may concern large numbers of files. In that case, you should let us know what you'd like to work on before you begin.
 
@@ -30,7 +30,7 @@ You can also choose from existing issues for which community contributions are w
 
 You can also look at our [open issues](https://github.com/appseconnect/docs/issues) list and volunteer to work on the ones you're interested in.
 
-**Step 2:** Fork the `/appseconnect/docs repo as needed and create a branch for your changes.
+**Step 2:** Fork the `/appseconnect/docs` repo as needed and create a branch for your changes.
 
 For small changes, you can use GitHub's web interface. Simply click the **Edit the file in your fork of this project** on the file you'd like to change. 
 GitHub creates the new branch for you when you submit the changes.
@@ -70,7 +70,7 @@ The APPSeCONNECT team will review your PR and let you know if there are any othe
 
 The maintainers will merge your PR into the master branch once feedback has been applied and your change is approved.
 
-On a certain cadence, we push all commits from master branch into the live branch and then you'll be able to see your contribution live at https://docs.microsoft.com/dotnet/.
+On a certain cadence, we push all commits from master branch into the live branch and then you'll be able to see your contribution live at https://docs.appseconnect.com/.
 
 ## DOs and DON'Ts
 
